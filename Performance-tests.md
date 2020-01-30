@@ -8,7 +8,7 @@ Let's try to find a common way of giving performance tests.
 4.) List the used command(s) 
 5.) List relevant environment variables
 
-** RK: Analysis speed on Haswell**
+** RK: Analysis speed on Haswell **
 
 I benchmarked processor_mpi.py, which uses the tasks_mpi interface, with a full analysis workload and using the mongodb backend for 20 time-steps. The wall-time for the run was 254 seconds.
 
@@ -67,7 +67,7 @@ Configuration file:
 * OMP_NUM_THREADS=32
 
 
-**RK Analysis speed on KNL **
+** RK Analysis speed on KNL **
 
 
 I benchmarked processor_mpi.py, which uses the tasks_mpi interface, with a full analysis workload and using the mongodb backend for 20 time-steps. The wall-time for the run was 1681 seconds.
