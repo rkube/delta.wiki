@@ -2,11 +2,11 @@ Please put results of your performance in here.
 
 Let's try to find a common way of giving performance tests.
 
-1.) Give a short description of what you are trying to benchmark and the result
-2.) List any used configuration files
-3.) The allocation on cori
-4.) List the used command(s) 
-5.) List relevant environment variables
+1. Give a short description of what you are trying to benchmark and the result
+2. List any used configuration files
+3. The allocation on cori
+4. List the used command(s) 
+5. List relevant environment variables
 
 **RK: Analysis speed on Haswell**
 
